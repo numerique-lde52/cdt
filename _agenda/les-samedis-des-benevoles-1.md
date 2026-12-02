@@ -25,6 +25,9 @@ texte: >-
   * Repas tiré du sac.
 
   * et bonne humeur au rendez-vous
+
+
+  Informations et inscriptions : cin.auberive@ligue52.org - 06 98 91 71 96
 date_start: 2026-12-12T09:00:00.000+01:00
 date_end: 2026-12-12T17:00:00.000+01:00
 localisation: Auberive
